@@ -16,3 +16,11 @@ Use an isolated Python environment with OpenCV, NumPy, Keras, Pillow, PyYAML, an
 Index a few candidate images first. Check that a query for one of those images returns an ID that resolves to a readable local file. Then try a small input photo. A missing candidate file can interrupt assembly even when the vector search succeeds.
 
 [similar.py](similar.py) explores similarity with locally saved feature vectors. The similarly named `Pinecone.py` and `pincone.py` are distinct files.
+
+## Compare tile sizes
+
+For a quick comparison, run the same photo with two different tile sizes. Smaller tiles preserve more detail but require more lookups. Compare a high-contrast edge and a flat background separately to see whether the change helps.
+
+---
+
+**Topics** · [python](https://github.com/topics/python) · [computer-vision](https://github.com/topics/computer-vision) · [vgg16](https://github.com/topics/vgg16) · [opencv](https://github.com/topics/opencv) · [pinecone](https://github.com/topics/pinecone) · [image-similarity](https://github.com/topics/image-similarity)

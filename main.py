@@ -3,6 +3,11 @@ import os
 from pincone import put
 from keras.models import Model
 from keras import applications
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 vgg16 = applications.VGG16(weights='imagenet', include_top=True, pooling='max', input_shape=(224, 224, 3))
 basemodel = Model(inputs=vgg16.input, outputs=vgg16.get_layer('fc2').output)
 
